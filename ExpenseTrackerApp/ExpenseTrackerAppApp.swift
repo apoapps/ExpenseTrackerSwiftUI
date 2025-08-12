@@ -13,5 +13,7 @@ struct ExpenseTrackerAppApp: App {
         WindowGroup {
             ContentView()
         }
+        ///Setting un the container
+        .modelContainer(for: [Expense.self, Category.self])
     }
 }
